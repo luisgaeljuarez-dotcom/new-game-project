@@ -1,0 +1,41 @@
+[gd_scene format=4 uid="uid://ci6mi3em23alb"]
+
+[ext_resource type="PackedScene" uid="uid://c2p3m3pgvh3l" path="res://escenas/bordes/bordes.tscn" id="1_r1e6l"]
+[ext_resource type="PackedScene" uid="uid://bptikhjjnaqp8" path="res://escenas/personaje/personaje.tscn" id="2_q1x2y"]
+[ext_resource type="PackedScene" uid="uid://crb5vp5wwinwy" path="res://escenas/contenedor_monedas/contenedor_monedas.tscn" id="3_1npjp"]
+[ext_resource type="Script" uid="uid://bl1omdv84u4en" path="res://escenas/moneda/moneda.gd" id="4_uc2ro"]
+[ext_resource type="PackedScene" uid="uid://waqmhqear27f" path="res://escenas/moneda/moneda.tscn" id="5_0qvs5"]
+[ext_resource type="TileSet" uid="uid://bod7jbwubjf2y" path="res://tile_sets/mazmorra.tres" id="6_ujmm5"]
+
+[node name="Node2D" type="Node2D" unique_id=2138416564]
+
+[node name="Bordes" parent="." unique_id=1380007964 instance=ExtResource("1_r1e6l")]
+
+[node name="Personaje" parent="." unique_id=1338466196 instance=ExtResource("2_q1x2y")]
+position = Vector2(199, 103)
+
+[node name="ContenedorMonedas" parent="." unique_id=511801876 instance=ExtResource("3_1npjp")]
+
+[node name="Moneda" parent="ContenedorMonedas" unique_id=539243405 instance=ExtResource("5_0qvs5")]
+position = Vector2(145, 64)
+
+[node name="Moneda2" parent="ContenedorMonedas" unique_id=626092711 instance=ExtResource("5_0qvs5")]
+position = Vector2(-177, 73)
+
+[node name="Moneda5" parent="ContenedorMonedas" unique_id=2064477285 instance=ExtResource("5_0qvs5")]
+position = Vector2(30, -82)
+
+[node name="Moneda3" parent="ContenedorMonedas" unique_id=1842507146 instance=ExtResource("5_0qvs5")]
+position = Vector2(16, -8)
+
+[node name="Moneda4" parent="ContenedorMonedas" unique_id=1019649560 instance=ExtResource("5_0qvs5")]
+position = Vector2(82, 26)
+
+[node name="Nivel" type="TileMapLayer" parent="." unique_id=845734107]
+tile_map_data = PackedByteArray("AAAJAAYAAAAAAAAAAAAIAAYAAAAAAAAAAAAIAAUAAAAAAAAAAAAJAAUAAAAAAAAAAAAFAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAEAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAABAAIAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAEAAAAAAAAAAAABAAEAAAAAAAAAAAD8////AAAAAAAAAAD9////AAAAAAAAAADz////AAAAAAAAAAD0////AAAAAAAAAAD1////AAAAAAAAAAD2////AAAAAAAAAAD3////AAAAAAAAAAD4////AAADAAEAAAD5////AAADAAEAAAD6////AAAAAAAAAAD7////AAAAAAAAAADz//3/AAACAAAAAAD0//3/AAACAAAAAAD2//v/AAAAAAAAAAD3//v/AAAAAAAAAAD4//v/AAAAAAAAAAD5//v/AAAAAAAAAAD6//v/AAAAAAAAAAD7//v/AAAAAAAAAAD8//v/AAAAAAAAAAD9//v/AAAAAAAAAAAAAPz/AAACAAAAAAABAPz/AAACAAAAAAACAPz/AAACAAAAAAADAPz/AAACAAAAAAAHAPz/AAACAAAAAAAIAPz/AAACAAAAAAAJAPz/AAACAAAAAAAKAPz/AAACAAAAAAALAPz/AAACAAAAAAD4/wQAAAAAAAAAAAD4/wUAAAAAAAAAAAD4/wYAAAAAAAAAAAD3/wQAAAACAAIAAAD3/wUAAAACAAIAAAD3/wYAAAACAAIAAAD5/wQAAAABAAIAAAD5/wUAAAABAAIAAAD5/wYAAAABAAIAAAA=")
+tile_set = ExtResource("6_ujmm5")
+
+[node name="Fondo" type="TileMapLayer" parent="." unique_id=455276284]
+z_index = -1
+tile_map_data = PackedByteArray("AAABAPn/AAACAAMAAAABAPr/AAACAAMAAAABAPv/AAACAAMAAAACAPn/AAACAAMAAAACAPr/AAACAAMAAAACAPv/AAACAAMAAAAJAPn/AAACAAMAAAAJAPr/AAACAAMAAAAJAPv/AAACAAMAAADz/wAAAAAAAAMAAAD0/wAAAAAAAAMAAAD1/wAAAAAAAAMAAAD2/wAAAAAAAAMAAAD3/wAAAAAAAAMAAAD4/wAAAAAAAAMAAAD5/wAAAAAAAAMAAAD6/wAAAAAAAAMAAAD7/wAAAAAAAAMAAAD8/wAAAAAAAAMAAAD9/wAAAAAAAAMAAAD2//z/AAAAAAMAAAD3//z/AAAAAAMAAAD4//z/AAAAAAMAAAD5//z/AAAAAAMAAAD6//z/AAAAAAMAAAD7//z/AAAAAAMAAAD8//z/AAAAAAMAAAD9//z/AAAAAAMAAAAAAAMAAAAAAAMAAAABAAMAAAAAAAMAAAAEAAUAAAAAAAMAAAAFAAUAAAAAAAMAAADz/wEAAAABAAMAAAD0/wEAAAABAAMAAAAHAAYAAAABAAMAAAA=")
+tile_set = ExtResource("6_ujmm5")

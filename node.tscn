@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bhss2rc30pepk"]
+
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="1_sy5k4"]
+
+[node name="PruebasFisicas" type="Node2D" unique_id=843473800]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=362957042]
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=674841630]
+texture = ExtResource("1_sy5k4")

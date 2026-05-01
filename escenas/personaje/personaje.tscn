@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bptikhjjnaqp8"]
+
+[ext_resource type="SpriteFrames" uid="uid://codqgqo3nlw8d" path="res://escenas/personaje/sprite_frames_personaje.tres" id="1_jqp8e"]
+[ext_resource type="Script" uid="uid://xibywf1qphyt" path="res://escenas/personaje/personaje.gd" id="1_yv5yb"]
+[ext_resource type="Material" uid="uid://dnqda1r6njvyo" path="res://escenas/personaje/material_personaje_rojo.tres" id="2_wky4x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jqp8e"]
+size = Vector2(14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yv5yb"]
+size = Vector2(14, 16)
+
+[node name="Personaje" type="CharacterBody2D" unique_id=1338466196 node_paths=PackedStringArray("animacion", "area_2d")]
+collision_layer = 4
+script = ExtResource("1_yv5yb")
+animacion = NodePath("Animacion")
+area_2d = NodePath("Area2D")
+material_personaje_rojo = ExtResource("2_wky4x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1848218356]
+shape = SubResource("RectangleShape2D_jqp8e")
+
+[node name="Animacion" type="AnimatedSprite2D" parent="." unique_id=978127535]
+texture_filter = 1
+sprite_frames = ExtResource("1_jqp8e")
+animation = &"idle"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=494896889]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1460783953]
+visible = false
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_yv5yb")

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b8gqapmlcaec2"]
+
+[ext_resource type="Script" uid="uid://cja3es7xvum2o" path="res://escenas/escena_principal/escena_principal.gd" id="1_plhmg"]
+[ext_resource type="PackedScene" uid="uid://birbc83sah867" path="res://escenas/nivel_1/nivel_1.tscn" id="1_viuk4"]
+[ext_resource type="PackedScene" uid="uid://bpbawd3k3ltp3" path="res://escenas/controlador_partida/controlador_partida.tscn" id="2_yoxmf"]
+[ext_resource type="PackedScene" uid="uid://ci6mi3em23alb" path="res://escenas/nivel_2/nivel_2.tscn" id="3_wi1rp"]
+[ext_resource type="PackedScene" uid="uid://hf0ujinlwa83" path="res://escenas/nivel_4/nivel_4.tscn" id="4_ictn0"]
+[ext_resource type="PackedScene" uid="uid://bvwjq8ivmxn80" path="res://escenas/nivel_3/nivel_3.tscn" id="4_px6n3"]
+[ext_resource type="PackedScene" uid="uid://d8b8fxabyn2g" path="res://escenas/escena_final/escena_final.tscn" id="4_sbgap"]
+[ext_resource type="AudioStream" uid="uid://csyoql15iygaw" path="res://musica/musica.wav" id="5_rrast"]
+[ext_resource type="PackedScene" uid="uid://bq25srxlblcsx" path="res://escenas/contador_muertes/contador_muertes.tscn" id="6_y7kll"]
+[ext_resource type="Script" uid="uid://dl6tpmemjfivt" path="res://escenas/escena_principal/controlador_pausa.gd" id="9_asb8d"]
+
+[node name="EscenaPrincipal" type="Node2D" unique_id=2100313759 node_paths=PackedStringArray("controlador_partida")]
+script = ExtResource("1_plhmg")
+niveles = Array[PackedScene]([ExtResource("1_viuk4"), ExtResource("3_wi1rp"), ExtResource("4_px6n3"), ExtResource("4_ictn0"), ExtResource("4_sbgap")])
+controlador_partida = NodePath("ControladorPartida")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1786987496]
+zoom = Vector2(2.4, 2.4)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1020910331]
+stream = ExtResource("5_rrast")
+autoplay = true
+bus = &"Musica"
+
+[node name="ControladorPartida" parent="." unique_id=52158003 instance=ExtResource("2_yoxmf")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1092823330]
+
+[node name="ContadorMuertes" parent="CanvasLayer" unique_id=2069197560 instance=ExtResource("6_y7kll")]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.0
+offset_top = 16.0
+offset_right = 0.0
+offset_bottom = 16.0
+grow_vertical = 1
+
+[node name="ControladorPausa" type="Node" parent="." unique_id=50777250]
+process_mode = 3
+script = ExtResource("9_asb8d")

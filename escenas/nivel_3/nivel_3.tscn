@@ -1,0 +1,56 @@
+[gd_scene format=4 uid="uid://bvwjq8ivmxn80"]
+
+[ext_resource type="PackedScene" uid="uid://c2p3m3pgvh3l" path="res://escenas/bordes/bordes.tscn" id="1_aybyx"]
+[ext_resource type="PackedScene" uid="uid://bptikhjjnaqp8" path="res://escenas/personaje/personaje.tscn" id="2_228f7"]
+[ext_resource type="PackedScene" uid="uid://crb5vp5wwinwy" path="res://escenas/contenedor_monedas/contenedor_monedas.tscn" id="3_eyipg"]
+[ext_resource type="TileSet" uid="uid://bod7jbwubjf2y" path="res://tile_sets/mazmorra.tres" id="4_upb0w"]
+[ext_resource type="PackedScene" uid="uid://waqmhqear27f" path="res://escenas/moneda/moneda.tscn" id="5_eyipg"]
+
+[node name="Nivel3" type="Node2D" unique_id=1062787360]
+
+[node name="Nivel" type="TileMapLayer" parent="." unique_id=65595299]
+position = Vector2(0, 1)
+tile_map_data = PackedByteArray("AADz/wQAAAAAAAAAAAD0/wQAAAAAAAAAAAD1/wQAAAAAAAAAAAD2/wQAAAAAAAAAAAD3/wQAAAADAAEAAAD4/wQAAAADAAEAAAD5/wQAAAAAAAAAAAD6/wQAAAAAAAAAAAD7/wQAAAAAAAAAAAD8/wQAAAADAAEAAAD9/wQAAAADAAEAAAD+/wQAAAAAAAAAAAD//wQAAAAAAAAAAAAAAAQAAAAAAAAAAAABAAQAAAADAAEAAAACAAQAAAADAAEAAAADAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAFAAQAAAAAAAAAAAAGAAQAAAADAAEAAAAHAAQAAAADAAEAAAAIAAQAAAAAAAAAAAAJAAQAAAAAAAAAAAAHAAEAAAAAAAAAAAAGAAEAAAAAAAAAAAAFAAEAAAAAAAAAAAACAAEAAAAAAAAAAAABAAEAAAAAAAAAAAD9/wEAAAAAAAAAAAD8/wEAAAAAAAAAAAD7/wEAAAAAAAAAAAD6/wEAAAADAAEAAAD3/wEAAAAAAAAAAAD2/wEAAAAAAAAAAADz//7/AAAAAAAAAAD0//7/AAAAAAAAAAD1//7/AAAAAAAAAAD2//7/AAAAAAAAAAD3//7/AAADAAEAAAD4//7/AAADAAEAAAD5//7/AAAAAAAAAAD6//7/AAAAAAAAAAD7//7/AAAAAAAAAAD8//7/AAADAAEAAAD9//7/AAADAAEAAAD+//7/AAAAAAAAAAD///7/AAAAAAAAAAABAP7/AAADAAEAAAACAP7/AAADAAEAAAADAP7/AAAAAAAAAAAEAP7/AAAAAAAAAAAFAP7/AAAAAAAAAAAGAP7/AAADAAEAAAAIAP7/AAAAAAAAAAAJAP7/AAAAAAAAAAAMAPv/AAAAAAAAAAALAPv/AAAAAAAAAAAKAPv/AAAAAAAAAAAJAPv/AAAAAAAAAAAIAPv/AAAAAAAAAAAHAPv/AAADAAEAAAAGAPv/AAAAAAAAAAAFAPv/AAAAAAAAAAAEAPv/AAAAAAAAAAADAPv/AAADAAEAAAACAPv/AAAAAAAAAAABAPv/AAAAAAAAAAAAAPv/AAADAAEAAAD///v/AAADAAEAAAD+//v/AAAAAAAAAAD9//v/AAADAAEAAAD8//v/AAAAAAAAAAD7//v/AAADAAEAAAD6//v/AAAAAAAAAAD5//v/AAADAAEAAAD4//v/AAAAAAAAAAD3//v/AAAAAAAAAAD2//v/AAAAAAAAAAD6/wcAAAAAAAAAAAAMAP//AAACAAAAAADz//z/AAACAAAAAADz//n/AAAAAAIAAAAMAPz/AAAAAAIAAADz////AAAAAAIAAADz/wIAAAACAAAAAAAMAAUAAAACAAAAAAAAAP7/AAAAAAAAAAD5/wEAAAAAAAAAAAD4/wEAAAAAAAAAAAD+/wEAAAAAAAAAAAD//wEAAAADAAEAAAAEAAEAAAADAAEAAAADAAEAAAAAAAAAAAAIAAEAAAAAAAAAAAAHAP7/AAADAAEAAAAAAAEAAAAAAAAAAAAJAAEAAAAAAAAAAAAKAAEAAAAAAAAAAAALAAEAAAAAAAAAAAAMAAEAAAAAAAAAAAAMAAIAAAAAAAIAAAA=")
+tile_set = ExtResource("4_upb0w")
+
+[node name="Fondo" type="TileMapLayer" parent="." unique_id=1119937991]
+
+[node name="Bordes" parent="." unique_id=1380007964 instance=ExtResource("1_aybyx")]
+
+[node name="ContenedorMonedas" parent="." unique_id=511801876 instance=ExtResource("3_eyipg")]
+
+[node name="Moneda" parent="ContenedorMonedas" unique_id=539243405 instance=ExtResource("5_eyipg")]
+position = Vector2(181, 44)
+
+[node name="Moneda2" parent="ContenedorMonedas" unique_id=1353598312 instance=ExtResource("5_eyipg")]
+position = Vector2(-9, 50)
+
+[node name="Moneda3" parent="ContenedorMonedas" unique_id=464413908 instance=ExtResource("5_eyipg")]
+position = Vector2(-181, -3)
+
+[node name="Moneda4" parent="ContenedorMonedas" unique_id=511608802 instance=ExtResource("5_eyipg")]
+position = Vector2(-49, 0)
+
+[node name="Moneda5" parent="ContenedorMonedas" unique_id=1795112325 instance=ExtResource("5_eyipg")]
+position = Vector2(109, 0)
+
+[node name="Moneda6" parent="ContenedorMonedas" unique_id=261703262 instance=ExtResource("5_eyipg")]
+position = Vector2(181, -52)
+
+[node name="Moneda7" parent="ContenedorMonedas" unique_id=1013691210 instance=ExtResource("5_eyipg")]
+position = Vector2(73, -48)
+
+[node name="Moneda8" parent="ContenedorMonedas" unique_id=223599101 instance=ExtResource("5_eyipg")]
+position = Vector2(-88, -48)
+
+[node name="Moneda9" parent="ContenedorMonedas" unique_id=699449366 instance=ExtResource("5_eyipg")]
+position = Vector2(-181, -99)
+
+[node name="Moneda10" parent="ContenedorMonedas" unique_id=1605921838 instance=ExtResource("5_eyipg")]
+position = Vector2(-1, -95)
+
+[node name="Moneda11" parent="ContenedorMonedas" unique_id=826637992 instance=ExtResource("5_eyipg")]
+position = Vector2(150, -96)
+
+[node name="Personaje" parent="." unique_id=1338466196 instance=ExtResource("2_228f7")]
+position = Vector2(-200, 104)
